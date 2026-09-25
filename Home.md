@@ -38,6 +38,7 @@ Then automate and operate:
 - [[Publish a service]] - create a DNS name and a reverse-proxy route in one step.
 - [[HTTPS for the web UI]] - serve SuperSimpleCA's own dashboard over HTTPS.
 - [[Maintenance and backups]] - renewals, revocation, and what to back up.
+- [[Settings reference]] - every setting in the dashboard, explained.
 - [[Troubleshooting and FAQ]] - common problems and answers.
 
 ## A note on safety

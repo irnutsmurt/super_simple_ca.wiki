@@ -22,4 +22,5 @@
 **Operate**
 - [[HTTPS for the web UI]]
 - [[Maintenance and backups]]
+- [[Settings reference]]
 - [[Troubleshooting and FAQ]]
